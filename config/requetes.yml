@@ -1,0 +1,15 @@
+pays: fr
+resultats_par_page: 50
+max_jours: 30          
+
+metiers:
+  - data engineer
+  - ingénieur data
+  - data analyst
+  - analyste data
+  - data scientist
+  - analytics engineer
+  - machine learning engineer
+  - data architect
+  - business intelligence
+  - consultant data
